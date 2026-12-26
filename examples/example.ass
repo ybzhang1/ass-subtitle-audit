@@ -1,0 +1,19 @@
+[Script Info]
+Title: ass-subtitle-audit example
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CN,Noto Sans CJK SC,44,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,2,72,72,366,1
+Style: EN,Noto Sans CJK SC,26,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,8,72,72,938,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:03.00,CN,,0,0,0,,今天我们聊聊字幕审计
+Dialogue: 0,0:00:01.00,0:00:03.00,EN,,0,0,0,,Today we talk about subtitle auditing
+Dialogue: 0,0:00:03.50,0:00:05.50,CN,,0,0,0,,偏移超过半秒就要报警
+Dialogue: 0,0:00:03.50,0:00:05.50,EN,,0,0,0,,Offsets over half a second raise a flag
+Dialogue: 0,0:00:06.00,0:00:08.00,CN,,0,0,0,,这一行故意错位了
+Dialogue: 0,0:00:06.00,0:00:08.00,EN,,0,0,0,,This line is deliberately misaligned

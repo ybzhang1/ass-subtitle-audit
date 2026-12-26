@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.ass
+!examples/*.ass
+*.mp4
+*.wav
+.env
